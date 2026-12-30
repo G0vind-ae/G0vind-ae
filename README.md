@@ -14,5 +14,5 @@ This is my **work** GitHub account. I build automation and applied-AI systems: a
 ## Elsewhere
 
 - Personal GitHub: [@D3vilsnar3](https://github.com/D3vilsnar3)
-- Portfolio: [d3vilsnare3.com](https://d3vilsnare3.com)
+- Portfolio: [d3vilsnar3.com](https://d3vilsnar3.com)
 - LinkedIn: [linkedin.com/in/devilasenare](https://www.linkedin.com/in/devilasenare)
