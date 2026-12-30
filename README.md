@@ -1,6 +1,6 @@
 # Govind Pradeep
 
-**Senior ML Engineer at [@AsimovXtech](https://github.com/AsimovXtech)**
+**Senior Automation and AI Engineer at [@AsimovXtech](https://github.com/AsimovXtech)**
 
 This is my **work** GitHub account. I build automation and applied-AI systems: autonomous agents, computer-vision models, and the infrastructure that lets them run unsupervised.
 
